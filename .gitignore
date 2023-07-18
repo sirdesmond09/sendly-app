@@ -85,7 +85,6 @@ target/
 __pycache__/
 local_settings.py
 
-.env
 db.sqlite3
 venv
 *.json# Created by https://www.gitignore.io
@@ -175,8 +174,9 @@ target/
 __pycache__/
 local_settings.py
 
-.env
 db.sqlite3
 venv
 *.json
 static
+config.bat
+node_modules
